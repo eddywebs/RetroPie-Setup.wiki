@@ -3,7 +3,7 @@
 
 ***
 
-* **Input config filepath **
+* **Input config filepath**
 `/home/pi/.emulationstation/es_input.cfg `
 
 * **To Add/Edit Emulationsation platforms**
